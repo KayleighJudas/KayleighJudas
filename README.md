@@ -1,12 +1,11 @@
-I BROKE MY GITHUB IMAGES OHMY GOD
-
 <p align="center">$\color{#a85e57}{Happy ​Holidays, ​whatever ​it ​is​ you ​celebrate.​ Color​ My​ Tree​ is ​linked ​below.}$</p>
 
 __________________________________________________________________________________________
 
 <p align="center">$\color{#B6D5C6}{PONYTOWN'S​ VIKTOR​ (ARCANE)​ AND ​MACHINE​ HERALD ​(LEAGUE​ OF ​LEGENDS) ← TY ​NOMINATIONS!}$</p>
 
-<p align="center"><img width="826" height="213" alt="Screenshot_2026-08-04_210544" src="https://github.com/user-attachments/assets/1604b9b5-659b-4d33-b850-1fa9b4825c69" /></p>
+<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/73895a35-b00f-42f6-a40b-051bdd3b8a9f" />
+</p>
 
 <p align="center">$\color{#776072}{``There​ is​ a​ message​ hidden​ within​ the​ pattern.​ I​ may​ be​ the​ only​ one​ who​ can​ see​ it.``}$</p>
 
@@ -34,7 +33,7 @@ ________________________________________________________________________________
 
 </div>
 
-<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/a3e98abe-b96c-4f1a-af68-d557e22193b6" />
+<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/fff3bef2-771b-421d-919f-f1d18f80de74" />
 </p>
 
 <p align="center">$\color{#794534}{Almost ​always ​sitting​ with ​my​ partner. ​Please ​treat ​them ​with​ kindness ​and ​respect.}$</p>
@@ -63,7 +62,7 @@ ________________________________________________________________________________
 
 </div>
 
-<p align="center"><img width="826" height="213" alt="19eef23c-5dea-43dc-8487-0d5f5835fe5b" src="https://github.com/user-attachments/assets/8a0ab11f-bd2a-4c8b-8806-2d69af389277" />
+<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/5473674f-d138-4b75-b227-3051a4802bf4" />
 </p>
 <p align="center">$\color{#802132}{I​ am ​a ​Viktor​ kin.​ It ​comforts​ me​ being​ referred ​to​ as ​him ​and ​his ​counterparts​;​ Arcane​ and​ League​ alike.}$</p>
 <div align="center">
@@ -88,7 +87,7 @@ ________________________________________________________________________________
 </tr>
 </table>
 
-<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/c54150e5-66a9-4e9e-aefd-04b614a7d2c9" />
+<p align="center"><img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/b44a17a2-f7f0-4cdc-84ae-35c3a0e90901" />
 </p>
 <p align="center">$\color{#D69A9C}{MORE​ WILL​ BE ​ADDED ​WHEN ​NECESSARY,​ I ​REVISE ​THIS ​OFTEN ​𖥔 ​@beautifulbydesign​ - ​ALT ​FOLLOW ​ACCOUNT}$</p>
 
