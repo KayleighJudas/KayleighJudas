@@ -93,7 +93,7 @@ ________________________________________________________________________________
 
 __________________________________________________________________________________________
 
-[Color My Tree](https://colormytree.me/2025/01M8KAVMMF2346XM5GE91N5AY3) ❪ 𖢔 ❫ Will open December 1st. ❪ ❅ ❫ Hate & Spam will be deleted. ❪ ☆ ❫ Please leave something actually meaningful.
+[Color My Tree](https://colormytree.me/2025/01M8KAVMMF2346XM5GE91N5AY3) ❪ 𖢔 ❫ Open for messages! ❪ ❅ ❫ Hate & Spam will be deleted. ❪ ☆ ❫ Please leave something actually meaningful.
 __________________________________________________________________________________________
 
 <p align="center">𖥔 All Nominations of mine! Thank you all Nomination pages! 𖥔</p>
