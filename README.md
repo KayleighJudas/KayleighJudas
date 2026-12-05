@@ -104,7 +104,7 @@ ________________________________________________________________________________
 [@pt-walk-of-fame](https://github.com/pt-walk-of-fame)
 [@ponychievements](https://github.com/ponychievements)
 [@charactersofpt](https://github.com/charactersofpt)
-[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@juminotown](https://github.com/juminotown) ♡\
+[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@juminotown](https://github.com/juminotown) [@marvelous-pt](https://github.com/marvelous-pt) ♡\
 ♡ [@THE-TEMPIST](https://github.com/THE-TEMPIST) -- For Machine Herald, Arcane Viktor, and Chronically Online players! ♡
 
 <p align="center"> ━━━━━━･❪ Ponytown's Viktor: ❫ ･━━━━━━ </p>
