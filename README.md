@@ -1,4 +1,4 @@
-<p align="center">$\color{#a85e57}{Happy ​Holidays, ​whatever ​it ​is​ you ​celebrate.​ Color​ My​ Tree​ is ​linked ​below.}$</p>
+<p align="center">$\color{#a85e57}{Happy New Years.}$</p>
 
 __________________________________________________________________________________________
 
@@ -91,9 +91,6 @@ ________________________________________________________________________________
 </p>
 <p align="center">$\color{#D69A9C}{MORE​ WILL​ BE ​ADDED ​WHEN ​NECESSARY,​ I ​REVISE ​THIS ​OFTEN ​𖥔 ​@beautifulbydesign​ - ​ALT ​FOLLOW ​ACCOUNT}$</p>
 
-__________________________________________________________________________________________
-
-[Color My Tree](https://colormytree.me/2026/01M8KAVMMF2346XM5GE91N5AY3) ❪ 𖢔 ❫ Open for messages! ❪ ❅ ❫ I appreciate them a ton! ❪ ☆ ❫ Please leave something actually meaningful.
 __________________________________________________________________________________________
 
 <p align="center">𖥔 All Nominations of mine! Thank you all Nomination pages! 𖥔</p>
