@@ -111,4 +111,8 @@ ________________________________________________________________________________
 ♡ [@pt-ship-nominations](https://github.com/pt-ship-nominations) -- For both Viktor & Jayvik ; Matching with [@FlSHB0NEZ](https://github.com/FlSHB0NEZ) ♡\
 ♡ [@pony-town-nominations](https://github.com/pony-town-nominations) -- for Machine Herald and Arcane Viktor! ♡
 
+<p align="center"> ━━━━━━･❪ Extra: ❫ ･━━━━━━ </p>
+
+♡ [@PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS) -- On the Nice List & Nominated for most jolly ponies! ♡
+
 __________________________________________________________________________________________
