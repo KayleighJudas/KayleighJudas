@@ -109,7 +109,7 @@ ________________________________________________________________________________
 ♡ [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) [@bug-town](https://github.com/bug-town) [@Knox-Event](https://github.com/Knox-Event) ♡\
 ♡ [@pt-everypony](https://github.com/pt-everypony) -- For both Viktor Fictionkin & Prettiest Github! ♡\
 ♡ [@pt-ship-nominations](https://github.com/pt-ship-nominations) -- For both Viktor & Jayvik ; Matching with [@FlSHB0NEZ](https://github.com/FlSHB0NEZ) ♡\
-♡ [@pony-town-nominations](https://github.com/pony-town-nominations) -- for Machine Herald and Arcane Viktor! ♡
+♡ [@pony-town-nominations](https://github.com/pony-town-nominations) -- for Machine Herald and Arcane Viktor! ♡\
 ♡ [PT-LIMINAL-TITLES](https://github.com/PT-LIMINAL-TITLES) -- For both Arcane Viktor and Most Active/Friendly players! ♡
 
 <p align="center"> ━━━━━━･❪ Extra: ❫ ･━━━━━━ </p>
